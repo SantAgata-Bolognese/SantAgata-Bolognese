@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Quan 👋
 
-<!--
-**SantAgata-Bolognese/SantAgata-Bolognese** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at **Lehigh University**. I like turning physics questions into things you can play with in a browser.
 
-Here are some ideas to get you started:
+### What happens when two waves meet?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I built a [virtual ripple tank](https://github.com/SantAgata-Bolognese/for_nyc) to help explain wave interference in Vietnamese. Set both sources to the same frequency, then change just one. Watch what happens to the places where the waves cancel out.
+
+**Try it locally** · Download `giao-thoa-song.html` and open it in your browser.
+
+### After class
+
+I play badminton, follow Formula 1, and enjoy 3D printing. One question I'd love to simulate next is how quickly a shuttlecock slows down after a smash.
+
+[LinkedIn](https://www.linkedin.com/in/hoang-quan-ngo-9295a7313/) · [Fireworks for Vietnamese Women's Day](https://github.com/SantAgata-Bolognese/20-10)
